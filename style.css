@@ -53,3 +53,17 @@ body.login{min-height:100vh;display:flex;align-items:center;justify-content:flex
 .rm{text-align:left;font-size:12px;margin:12px 0;display:flex;gap:6px;align-items:center}.lg .btn{width:100%;padding:11px;font-size:13px}
 .msg{font-size:12px;padding:8px;border-radius:6px;margin-top:10px;display:none}.msg.err{display:block;background:#fde3e3;color:#c62828}.msg.ok{display:block;background:#dff3e6;color:#1e7b3a}
 .help{font-size:11px;margin-top:14px;color:#556}.help a{color:#1a6aa8;display:block;margin-top:4px}
+/* icons */
+.ic{display:inline-flex;vertical-align:-3px}.ic svg{width:16px;height:16px}
+.nav .ic{margin-right:10px}.nav .ic svg{width:17px;height:17px}.ib .ic svg{width:19px}.av .ic svg{width:17px;height:17px}
+.me .ic svg{width:17px}.pm .ic svg{width:13px}.ccard .ic svg{width:26px;height:26px}.ccard .ic{color:var(--c)}.ccard .ar svg{width:18px}
+.mat .ic svg{width:30px;height:30px}.next .ic{color:#1a6aa8}.card h2 .ic{color:#1a6aa8}
+.sb{position:relative;display:flex;align-items:center}.sb .ic{position:absolute;left:10px;color:#17375c}.sb .ic svg{width:13px;height:13px}#topbar .sb input{padding-left:30px}
+.f .ic{position:absolute;left:11px;top:10px;color:#17375c}.lg input[type=text],.lg input[type=password]{padding-left:34px}.eye .ic svg{width:17px}
+.help .ic svg{width:14px}.grid4 .card .ic{color:#1a6aa8;margin-right:4px}.grid4 .card:nth-child(3) .ic{color:#e53935}
+.eye .ic{position:static;color:#17375c}
+
+.logo img{width:92px;display:block;margin:0 auto}
+.lglogo{width:150px;display:block;margin:0 auto 4px}
+body.login{background:url(assets/login-bg.jpg) center/cover no-repeat}
+.lg{background:#ffffff8c;backdrop-filter:blur(8px)}

@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Login | Student Portal</title><link rel="stylesheet" href="style.css">
 <!-- Microsoft Clarity is loaded from script.js (set CLARITY_ID there) --></head>
-<body class="login" data-page="login"><div class="lg"><h2 style="font-size:20px;letter-spacing:1px">im|sciences</h2><p class="sub">Student Portal</p><h1>Welcome Back!</h1><p class="sub">Sign in to get access to your student account</p>
-<form id="login-form" novalidate><label for="student-id">Student ID<em>*</em></label><div class="f"><input type="text" id="student-id" placeholder="Enter your student ID (240xxxxxx)"></div>
-<label for="password">Password<em>*</em></label><div class="f"><input type="password" id="password" placeholder="Enter your password (CNIC)"><button type="button" class="eye" id="toggle-pass" aria-label="Show password">👁</button></div>
+<body class="login" data-page="login"><div class="lg"><img class="lglogo" src="assets/logo-dark.png" alt="IMSciences"><p class="sub">Student Portal</p><h1>Welcome Back!</h1><p class="sub">Sign in to get access to your student account</p>
+<form id="login-form" novalidate><label for="student-id">Student ID<em>*</em></label><div class="f"><i data-i="user"></i><input type="text" id="student-id" placeholder="Enter your student ID (240xxxxxx)"></div>
+<label for="password">Password<em>*</em></label><div class="f"><i data-i="lock"></i><input type="password" id="password" placeholder="Enter your password (CNIC)"><button type="button" class="eye" id="toggle-pass" aria-label="Show password"><i data-i="eye"></i></button></div>
 <label class="rm"><input type="checkbox" id="remember"> Remember me</label><button class="btn" id="login-btn" type="submit">Login</button><div id="login-msg" class="msg" role="alert"></div></form>
-<div class="help">Need Help?<a id="contact-erp" href="mailto:erp@imsciences.edu.pk">Contact ERP Department 🎧</a></div></div><script src="script.js"></script></body></html>
+<div class="help">Need Help?<a id="contact-erp" href="mailto:erp@imsciences.edu.pk">Contact ERP Department <i data-i="headset"></i></a></div></div><script src="script.js"></script></body></html>
