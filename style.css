@@ -1,6 +1,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:auto}
 body{font-family:Inter,Segoe UI,Arial,sans-serif;background:#f3f7fc;color:#17375c;font-size:14px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 a{color:inherit;text-decoration:none}button,summary{font:inherit;cursor:pointer}
 .ic{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;vertical-align:-3px}
 .rad{position:absolute;opacity:0;pointer-events:none}
