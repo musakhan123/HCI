@@ -47,6 +47,7 @@ table{width:100%;border-collapse:collapse;font-size:12px}th{background:#e4eef9;t
 #f-pending:checked~table tbody tr:not(.pending),#f-submitted:checked~table tbody tr:not(.submitted),#f-overdue:checked~table tbody tr:not(.overdue){display:none}
 .tag{padding:3px 10px;border-radius:10px;font-size:12px;background:#fdf0d5;color:#b36b00}.tag.s{background:#dff3e6;color:#1e7b3a}.tag.od{background:#fde3e3;color:#c62828}.od{color:#c62828}
 .tt td{vertical-align:top;height:90px;border:1px solid #eef2f7}.cl{border-radius:6px;padding:6px;font-size:11px;border:1px solid;line-height:1.4}.cl.h{background:#eaf2fd;border-color:#1a6aa8}.cl.n{background:#efe9fb;border-color:#7a4fd0}.cl.a{background:#e7f5ec;border-color:#2e8b57}
+.tt td.no-classes{color:#4f6379;text-align:center}
 .bar{height:7px;background:#e4eaf1;border-radius:4px;flex:1}.bar i{display:block;height:100%;background:#1a6aa8;border-radius:4px}
 .arow{display:flex;align-items:center;gap:20px;font-size:13px}.arow b{width:220px}
 .chart{display:flex;align-items:flex-end;gap:50px;height:150px;border-bottom:1px solid #ccd;padding:0 30px}.chart div{width:40px;background:#1a4a72;text-align:center;font-size:11px;color:#1a4a72;position:relative}.chart div span{position:absolute;top:-16px;left:0;right:0}.chart .f{background:#1a6aa8}
