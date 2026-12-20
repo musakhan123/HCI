@@ -30,7 +30,7 @@ main{flex:1;min-width:0}
 h1{font-size:22px}h2{font-size:15px;margin-bottom:10px}.sub{font-size:12px;color:#556a80;margin-top:3px}
 .on-track{color:#155d2b}
 .chip,select{background:#fff;border:1px solid #d5e0ec;border-radius:6px;padding:8px 14px;font-size:12px;color:#17375c}
-.grade{color:#155d2b!important;font-weight:700}
+.grade{color:#0b3d1c!important;font-weight:700}
 .card{background:#fff;border-radius:8px;box-shadow:0 1px 4px #0001;padding:16px;margin-bottom:16px}
 .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:16px}.grid4 .card{margin:0}.grid4 b{display:block;font-size:26px;margin:4px 0}.grid4 .card>.ic{color:#1a6aa8;margin-right:4px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
