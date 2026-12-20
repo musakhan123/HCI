@@ -123,12 +123,15 @@ body.login{min-height:100vh;padding:16px}
 #sidebar{position:relative}
 .mobile-menu-toggle{position:absolute;opacity:0;pointer-events:none}
 .mobile-menu-button{display:flex;position:absolute;right:10px;top:10px;width:36px;height:36px;align-items:center;justify-content:center;border-radius:6px;background:#fff;color:#17375c;font-size:22px;font-weight:700;z-index:31}
-#sidebar .logo{display:flex;align-items:center;gap:8px;padding-right:46px;max-width:none}
-#sidebar .logo img{content:url("assets/logo-dark.png");width:96px;max-width:none;height:auto;margin:0}
-#sidebar .logo div{display:block;font-size:13px}
-#sidebar nav{display:none!important}
+#sidebar{height:56px!important;overflow:visible}
+#sidebar .logo{height:40px;display:flex;align-items:center;gap:8px;padding:0 46px 0 0;margin:0;border:0;max-width:none}
+#sidebar .logo img{content:url("assets/logo-white.png");width:150px;max-width:none;height:auto;margin:0}
+#sidebar .logo div{display:none!important}
+#sidebar nav{display:none!important;position:absolute;top:56px;left:0;right:0;width:100%;max-height:calc(100vh - 56px);overflow-y:auto;background:#1a4a72;padding:8px;flex-direction:column;z-index:30}
+#sidebar nav .nav{width:100%;margin:0}
 #sidebar .mobile-menu-toggle:checked~nav{display:flex!important}
 #sidebar .mobile-menu-toggle:checked~.mobile-menu-button{background:#e4eef9}
+#sidebar .me,body.app #sidebar .me{display:none!important}
 #topbar{min-height:56px}
 .content{padding-top:8px}
 .content>.head{margin-bottom:10px}
