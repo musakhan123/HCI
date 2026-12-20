@@ -45,7 +45,7 @@ table{width:100%;border-collapse:collapse;font-size:12px}th{background:#e4eef9;t
 .tabs label{display:inline-block;background:#fff;border:1px solid #d5e0ec;border-radius:6px;padding:7px 18px;margin:0 6px 12px 0;font-size:12px;cursor:pointer}
 #f-all:checked~.tabs [for=f-all],#f-pending:checked~.tabs [for=f-pending],#f-submitted:checked~.tabs [for=f-submitted],#f-overdue:checked~.tabs [for=f-overdue]{background:#1a6aa8;color:#fff}
 #f-pending:checked~table tbody tr:not(.pending),#f-submitted:checked~table tbody tr:not(.submitted),#f-overdue:checked~table tbody tr:not(.overdue){display:none}
-.tag{padding:3px 10px;border-radius:10px;font-size:12px;background:#fdf0d5;color:#b36b00}.tag.s{background:#dff3e6;color:#1e7b3a}.tag.od{background:#fde3e3;color:#c62828}.od{color:#c62828}
+.tag{padding:3px 10px;border-radius:10px;font-size:12px;background:#fdf0d5;color:#805000}.tag.s{background:#dff3e6;color:#1e7b3a}.tag.od{background:#fde3e3;color:#c62828}.od{color:#c62828}
 .tt td{vertical-align:top;height:90px;border:1px solid #eef2f7}.cl{border-radius:6px;padding:6px;font-size:11px;border:1px solid;line-height:1.4}.cl.h{background:#eaf2fd;border-color:#1a6aa8}.cl.n{background:#efe9fb;border-color:#7a4fd0}.cl.a{background:#e7f5ec;border-color:#2e8b57}
 .tt td.no-classes{color:#4f6379;text-align:center}
 .bar{height:7px;background:#e4eaf1;border-radius:4px;flex:1}.bar i{display:block;height:100%;background:#1a6aa8;border-radius:4px}
