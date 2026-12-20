@@ -117,3 +117,21 @@ body.login{min-height:100vh;padding:16px}
 .lglogo{max-width:150px}
 .chart{gap:10px;padding:0 8px}
 }
+
+.mobile-menu-toggle,.mobile-menu-button{display:none}
+@media(max-width:800px){
+#sidebar{position:relative}
+.mobile-menu-toggle{position:absolute;opacity:0;pointer-events:none}
+.mobile-menu-button{display:flex;position:absolute;right:10px;top:10px;width:36px;height:36px;align-items:center;justify-content:center;border-radius:6px;background:#fff;color:#17375c;font-size:22px;font-weight:700;z-index:31}
+#sidebar .logo{display:flex;align-items:center;gap:8px;padding-right:46px;max-width:none}
+#sidebar .logo img{content:url("assets/logo-dark.png");width:96px;max-width:none;height:auto;margin:0}
+#sidebar .logo div{display:block;font-size:13px}
+#sidebar nav{display:none!important}
+#sidebar .mobile-menu-toggle:checked~nav{display:flex!important}
+#sidebar .mobile-menu-toggle:checked~.mobile-menu-button{background:#e4eef9}
+#topbar{min-height:56px}
+.content{padding-top:8px}
+.content>.head{margin-bottom:10px}
+.content .card{margin-bottom:10px}
+body.app .me{display:none}
+}
